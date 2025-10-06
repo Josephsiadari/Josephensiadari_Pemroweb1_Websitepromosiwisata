@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOJO Traveling Nusantara - Kontak</title>
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; background-color: #f0f4f8; }
+        .main-table { width: 100%; max-width: 1200px; margin: 20px auto; border-collapse: collapse; background-color: #ffffff; box-shadow: 0 10px 20px rgba(0,0,0,0.1); border-radius: 12px; overflow: hidden; }
+        .main-table td, .main-table th { border: 1px solid #e5e7eb; padding: 24px; vertical-align: top; }
+        .header-cell { background: linear-gradient(to right, #005c97, #363795); color: white; border: none; }
+        .nav-cell { background-color: #f8fafc; }
+        .nav-link { display: block; padding: 12px 16px; border-radius: 8px; color: #334155; font-weight: 500; transition: all 0.3s ease; }
+        .nav-link:hover, .nav-link.active { background-color: #005c97; color: white; transform: translateX(5px); }
+        .section-title { font-size: 1.75rem; font-weight: 700; color: #1e40af; margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 2px solid #60a5fa; }
+        .cta-button { margin-top: 1rem; background: linear-gradient(to right, #1fa2ff, #12d8fa, #a6ffcb); color: white; font-weight: bold; padding: 12px 24px; border-radius: 8px; transition: all 0.3s ease; border: none; cursor: pointer; }
+        .cta-button:hover { box-shadow: 0 5px 15px rgba(21, 173, 255, 0.4); }
+        .footer-cell { background-color: #1e293b; color: white; border: none; }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <table class="main-table">
+        <!-- Header -->
+        <tr>
+            <td colspan="2" class="text-center header-cell">
+                <h1 class="text-4xl font-bold">JOJO Traveling Nusantara</h1>
+                <p class="mt-2 text-lg">Jelajahi Keindahan Alam dan Budaya Nusantara</p>
+            </td>
+        </tr>
+        <!-- Konten -->
+        <tr>
+            <!-- Navigasi -->
+            <td class="w-1/4 nav-cell">
+                <h2 class="text-xl font-semibold mb-4 border-b pb-2">Menu Navigasi</h2>
+                <ul class="space-y-2">
+                    <li><a href="index.html" class="nav-link">Beranda</a></li>
+                    <li><a href="destinasi.html" class="nav-link">Destinasi Populer</a></li>
+                    <li><a href="galeri.html" class="nav-link">Galeri Foto</a></li>
+                    <li><a href="tentang.html" class="nav-link">Tentang Kami</a></li>
+                    <li><a href="kontak.html" class="nav-link active">Kontak</a></li>
+                </ul>
+            </td>
+            <!-- Isi -->
+            <td class="w-3/4">
+                <div id="kontak">
+                    <h2 class="section-title">Kontak & Pemesanan</h2>
+                    <p class="text-gray-600 mb-4">
+                        Tertarik untuk merencanakan liburan impian Anda? Hubungi kami melalui kontak di bawah ini untuk mendapatkan penawaran terbaik.
+                    </p>
+                    <div class="bg-blue-50 p-4 rounded-lg">
+                        <p><strong>Telepon:</strong> <a href="tel:+62895611358787" class="text-blue-600 hover:underline">+62 895-6113-58787</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:info@jojotravelingnusantara.com" class="text-blue-600 hover:underline">info@jojotravelingnusantara.com</a></p>
+                        <p><strong>Alamat:</strong> Jl. Pariwisata No. 123, Jakarta, Indonesia</p>
+                    </div>
+                    <a href="#">
+                        <button class="cta-button">Pesan Sekarang via WhatsApp</button>
+                    </a>
+                </div>
+            </td>
+        </tr>
+        <!-- Footer -->
+        <tr>
+            <td colspan="2" class="text-center footer-cell">
+                <p>&copy; 2025 JOJO Traveling Nusantara. Hak Cipta Dilindungi.</p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOJO Traveling Nusantara - Destinasi Populer</title>
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; background-color: #f0f4f8; }
+        .main-table { width: 100%; max-width: 1200px; margin: 20px auto; border-collapse: collapse; background-color: #ffffff; box-shadow: 0 10px 20px rgba(0,0,0,0.1); border-radius: 12px; overflow: hidden; }
+        .main-table td, .main-table th { border: 1px solid #e5e7eb; padding: 24px; vertical-align: top; }
+        .header-cell { background: linear-gradient(to right, #005c97, #363795); color: white; border: none; }
+        .nav-cell { background-color: #f8fafc; }
+        .nav-link { display: block; padding: 12px 16px; border-radius: 8px; color: #334155; font-weight: 500; transition: all 0.3s ease; text-decoration: none; }
+        .nav-link:hover, .nav-link.active { background-color: #005c97; color: white; transform: translateX(5px); }
+        .section-title { font-size: 1.75rem; font-weight: 700; color: #1e40af; margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 2px solid #60a5fa; }
+        .footer-cell { background-color: #1e293b; color: white; border: none; }
+        .wisata-card { margin-bottom: 2rem; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); transition: all 0.3s ease; }
+        .wisata-card:hover { transform: translateY(-5px); box-shadow: 0 8px 15px rgba(0,0,0,0.1); }
+        .wisata-image { width: 100%; height: auto; border-radius: 12px; }
+        .cta-button { margin-top: 1rem; background: linear-gradient(to right, #1fa2ff, #12d8fa, #a6ffcb); color: white; font-weight: bold; padding: 12px 24px; border-radius: 8px; transition: all 0.3s ease; border: none; cursor: pointer; display: inline-block; text-decoration: none; }
+        .cta-button:hover { box-shadow: 0 5px 15px rgba(21, 173, 255, 0.4); }
+        .detail-box { background-color: #F7FAFC; padding: 1.5rem; border-radius: 0.375rem; margin-top: 1rem; }
+        .paket-detail-title { font-weight: 600; color: #2C5282; margin-top: 1rem; margin-bottom: 0.5rem; }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+    <table class="main-table">
+        <!-- Header -->
+        <tr>
+            <td colspan="2" class="text-center header-cell">
+                <h1 style="font-size: 2.25rem; font-weight: bold;">JOJO Traveling Nusantara</h1>
+                <p style="margin-top: 0.5rem; font-size: 1.125rem;">Jelajahi Keindahan Alam dan Budaya Nusantara</p>
+            </td>
+        </tr>
+        <!-- Konten -->
+        <tr>
+            <!-- Navigasi -->
+            <td class="w-1/4 nav-cell">
+                <h2 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 1rem; border-bottom: 1px solid #CBD5E0; padding-bottom: 0.5rem;">Menu Navigasi</h2>
+                <ul style="list-style: none; padding: 0; space-y: 0.5rem;">
+                    <li><a href="index.html" class="nav-link">Beranda</a></li>
+                    <li><a href="destinasi.html" class="nav-link active">Destinasi Populer</a></li>
+                    <li><a href="galeri.html" class="nav-link">Galeri Foto</a></li>
+                    <li><a href="tentang.html" class="nav-link">Tentang Kami</a></li>
+                    <li><a href="kontak.html" class="nav-link">Kontak</a></li>
+                </ul>
+            </td>
+            <!-- Isi -->
+            <td class="w-3/4">
+                <div>
+                    <h2 class="section-title">Destinasi Populer</h2>
+                    <div style="space-y: 3rem;">
+                        <!-- Destinasi 1: Bali -->
+                        <div class="wisata-card">
+                            <h3 style="font-size: 1.5rem; font-weight: 600; color: #2C5282; margin-bottom: 0.5rem;">1. Bali - Pulau Dewata</h3>
+                            <img src="https://image2url.com/images/1759754099424-e2ee8a69-ff25-4039-8ca2-e31d23041ea7.jpg" alt="Pemandangan Indah Bali" class="wisata-image">
+                            <p style="color: #4A5568; margin-top: 1rem; line-height: 1.6;">
+                                Bali, yang dikenal sebagai Pulau Dewata, adalah permata pariwisata Indonesia yang memadukan keindahan alam spektakuler dengan budaya Hindu yang unik dan hidup. Pulau ini menawarkan segalanya, mulai dari pantai berpasir putih di selatan seperti Kuta dan Seminyak, hingga sawah terasering zamrud di Ubud yang menenangkan jiwa, serta gunung berapi megah yang menantang untuk didaki.
+                            </p>
+                            <div class="detail-box">
+                                <ul style="list-style: none; padding: 0; color: #4A5568;">
+                                    <li style="margin-bottom: 0.5rem;"><strong>Paket:</strong> Tour 3 Hari 2 Malam, Paket Bulan Madu</li>
+                                    <li style="margin-bottom: 0.5rem;"><strong>Durasi:</strong> 3 - 7 Hari</li>
+                                    <li style="margin-bottom: 0.5rem;"><strong>Fasilitas:</strong> Hotel Bintang 5, Transportasi Pribadi</li>
+                                    <li><strong>Harga Mulai:</strong> <span style="font-weight: bold; color: #38A169;">Rp 2.500.000 / orang</span></li>
+                                </ul>
+                                <h4 class="paket-detail-title">Detail Isi Paket Tour (3H2M):</h4>
+                                <p style="color: #4A5568; font-size: 0.9rem;">Termasuk kunjungan ke Pura Tanah Lot, santap malam seafood di Jimbaran, tur budaya di Ubud (Monkey Forest & Pasar Seni), dan aktivitas olahraga air di Tanjung Benoa.</p>
+                            </div>
+                            <a href="kontak.html" class="cta-button">Kontak & Pemesanan</a>
+                        </div>
+                        <!-- Destinasi 2: Borobudur -->
+                        <div class="wisata-card">
+                            <h3 style="font-size: 1.5rem; font-weight: 600; color: #2C5282; margin-bottom: 0.5rem;">2. Candi Borobudur, Jawa Tengah</h3>
+                            <img src="https://image2url.com/images/1759754006731-8e65471c-5c90-4231-9815-82fe566459f0.jpg" alt="Megahnya Candi Borobudur" class="wisata-image">
+                            <p style="color: #4A5568; margin-top: 1rem; line-height: 1.6;">
+                                Candi Borobudur adalah monumen Buddha terbesar di dunia dan sebuah situs Warisan Dunia UNESCO. Terletak di tengah kehijauan Jawa Tengah, candi ini dibangun pada abad ke-9 dan dihiasi dengan 2.672 panel relief serta 504 arca Buddha. Pengalaman paling magis adalah menyaksikan matahari terbit dari puncak stupa, di mana siluet candi perlahan muncul dari kabut dengan latar belakang Gunung Merapi.
+                            </p>
+                            <div class="detail-box">
+                                <ul style="list-style: none; padding: 0; color: #4A5568;">
+                                    <li style="margin-bottom: 0.5rem;"><strong>Paket:</strong> Sunrise Tour, Paket Edukasi Sejarah</li>
+                                    <li style="margin-bottom: 0.5rem;"><strong>Durasi:</strong> 1 Hari</li>
+                                    <li style="margin-bottom: 0.5rem;"><strong>Fasilitas:</strong> Tiket Masuk, Pemandu Lokal</li>
+                                    <li><strong>Harga Mulai:</strong> <span style="font-weight: bold; color: #38A169;">Rp 500.000 / orang</span></li>
+                                </ul>
+                                <h4 class="paket-detail-title">Detail Isi Paket Sunrise Tour:</h4>
+                                <p style="color: #4A5568; font-size: 0.9rem;">Termasuk tiket masuk khusus sebelum jam buka umum untuk menikmati matahari terbit dari puncak candi, kopi/teh hangat, dan pemandu lokal yang akan menjelaskan sejarah serta relief candi.</p>
+                            </div>
+                            <a href="kontak.html" class="cta-button">Kontak & Pemesanan</a>
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+        <!-- Footer -->
+        <tr>
+            <td colspan="2" class="text-center footer-cell">
+                <p>&copy; 2025 Pesona Indonesia. Hak Cipta Dilindungi.</p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
+
